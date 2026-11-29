@@ -3,11 +3,13 @@
 [![Backend Status](https://github.com/tmythicator/ticker-rush/actions/workflows/backend-test.yml/badge.svg)](https://github.com/tmythicator/ticker-rush/actions/workflows/backend-test.yml)
 [![Frontend Status](https://github.com/tmythicator/ticker-rush/actions/workflows/frontend-test.yml/badge.svg)](https://github.com/tmythicator/ticker-rush/actions/workflows/frontend-test.yml)
 [![Built With Nix](https://img.shields.io/badge/Built_With-Nix-5277C3.svg?logo=nixos&logoColor=white)](https://nixos.org)
-[![Live Site](https://img.shields.io/badge/Live-tickerrush.com-brightgreen)](https://tickerrush.com)
+[![Status](https://img.shields.io/badge/Status-Self--Hosted-blue)](#quick-start)
 
 ## Overview
 
-Ticker Rush is a high-performance, real-time stock trading simulator. The project's core mission is to make the experience of trading stocks enjoyable and risk-free. Access the live platform at **[tickerrush.com](https://tickerrush.com)**.
+Ticker Rush is a high-performance, real-time stock trading simulator. The project's core mission is to make the experience of trading stocks enjoyable and risk-free.
+
+> **Note:** The public hosted demo has been retired. You can watch the walkthrough video below or run the full stack locally via [Quick Start](#quick-start).
 
 Participants start with equal virtual budgets and trade stocks and ETFs. The primary objective is to maximize portfolio value and compete for the top of the leaderboard.
 
@@ -28,19 +30,13 @@ Ticker Rush is evolving from a core simulator to a fully featured trading ecosys
 - [x] Basic Interactive Dashboard (React).
 - [x] Automated Database Migrations & Secure Admin Seeding.
 
-### Phase 2: Advanced Trading & Social [LIVE]
+### Phase 2: Advanced Trading & Social [COMPLETE]
 
 - [x] Production-ready Docker Orchestration.
 - [x] Independent Frontend Environment (Vite + GHCR).
 - [x] Global Leaderboards & Social Profiles.
 - [x] Multi-asset support (Options, Crypto).
 - [x] Portfolio Performance Analytics.
-
-### Phase 3: AI-Driven Ecosystem
-
-- [ ] Competitive AI Trading Agents (LangChain + Bun).
-- [ ] Natural Language Trading Interface.
-- [ ] Automated Strategy Backtesting.
 
 ## Architecture
 
